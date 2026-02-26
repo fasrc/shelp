@@ -1,0 +1,30 @@
+commands:
+  - name: custom-analyze
+    category: CUSTOM_TOOLS
+    short_description: "Analyze job output and performance"
+    long_description: "Advanced tool for analyzing job execution results, performance metrics, and resource utilization patterns across multiple job runs."
+    examples:
+      - "custom-analyze job-123"
+      - "custom-analyze --performance job-456"
+      - "custom-analyze --compare job-1 job-2"
+    related_commands:
+      - sbatch
+      - sacct
+    tips:
+      - "Use custom-analyze after job completion to identify bottlenecks"
+      - "Compare multiple jobs to find optimization opportunities"
+      - "Performance reports help optimize resource requests"
+
+  - name: quick-debug
+    category: CUSTOM_TOOLS
+    short_description: "Quick debugging tool for job issues"
+    long_description: "Rapidly diagnose common job execution problems including resource constraints, dependency failures, and scheduling issues."
+    examples:
+      - "quick-debug job-789"
+      - "quick-debug --all"
+    related_commands:
+      - squeue
+      - scancel
+    tips:
+      - "Run quick-debug on failed jobs to understand failure reasons"
+      - "Output includes suggested fixes for common problems"

@@ -1,0 +1,12 @@
+theme: solarized
+pager: more
+auto_search: false
+show_tips: false
+custom_command_dirs:
+  - /usr/local/shelp/plugins
+  - ~/.local/shelp/plugins
+aliases:
+  sq: squeue
+  sb: sbatch
+  sc: scancel
+  si: sinfo
